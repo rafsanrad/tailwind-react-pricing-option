@@ -1,0 +1,54 @@
+[
+  {
+    "id": "GYM001",
+    "name": "Iron Paradise Fitness",
+    "price": 50,
+    "description": "A modern gym with state-of-the-art equipment and professional trainers.",
+    "features": [
+      "24/7 Access",
+      "Personal Training",
+      "Cardio Zone",
+      "Strength Machines",
+      "Free Wi-Fi"
+    ]
+  },
+  {
+    "id": "GYM002",
+    "name": "Flex & Burn Studio",
+    "price": 35,
+    "description": "Affordable fitness studio focused on group classes and functional training.",
+    "features": [
+      "Yoga Classes",
+      "HIIT Sessions",
+      "Locker Rooms",
+      "Nutrition Guidance",
+      "Community Events"
+    ]
+  },
+  {
+    "id": "GYM003",
+    "name": "Titan Strength Club",
+    "price": 60,
+    "description": "Premium strength training facility for serious athletes and bodybuilders.",
+    "features": [
+      "Olympic Lifting Platforms",
+      "Power Racks",
+      "Supplement Bar",
+      "Sauna & Steam Room",
+      "Dedicated Recovery Zone"
+    ]
+  },
+  {
+    "id": "GYM004",
+    "name": "Pulse Cardio Hub",
+    "price": 40,
+    "description": "Specialized in cardio workouts with advanced treadmills and cycling equipment.",
+    "features": [
+      "Spin Classes",
+      "Heart Rate Monitoring",
+      "Virtual Running Tracks",
+      "Smoothie Bar",
+      "Music & Lighting Effects"
+    ]
+  }
+]
