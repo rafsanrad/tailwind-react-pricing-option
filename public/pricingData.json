@@ -15,6 +15,7 @@
   {
     "id": "GYM002",
     "name": "Flex & Burn Studio",
+    "popular":true,
     "price": 35,
     "description": "Affordable fitness studio focused on group classes and functional training.",
     "features": [
@@ -37,18 +38,6 @@
       "Sauna & Steam Room",
       "Dedicated Recovery Zone"
     ]
-  },
-  {
-    "id": "GYM004",
-    "name": "Pulse Cardio Hub",
-    "price": 40,
-    "description": "Specialized in cardio workouts with advanced treadmills and cycling equipment.",
-    "features": [
-      "Spin Classes",
-      "Heart Rate Monitoring",
-      "Virtual Running Tracks",
-      "Smoothie Bar",
-      "Music & Lighting Effects"
-    ]
   }
+  
 ]

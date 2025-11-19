@@ -1,0 +1,29 @@
+[
+  {
+    "id": "STU101",
+    "name": "Rafsan Ahmed",
+    "marks": {
+      "physics": 85,
+      "chemistry": 78,
+      "math": 92
+    }
+  },
+  {
+    "id": "STU102",
+    "name": "Nusrat Jahan",
+    "marks": {
+      "physics": 74,
+      "chemistry": 81,
+      "math": 88
+    }
+  },
+  {
+    "id": "STU103",
+    "name": "Tanvir Hasan",
+    "marks": {
+      "physics": 90,
+      "chemistry": 84,
+      "math": 79
+    }
+  }
+]
